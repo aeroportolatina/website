@@ -8,6 +8,23 @@
 
 ---
 
+## 0. INVIO EFFETTUATO — 23 settembre 2026
+
+L'osservazione è stata trasmessa via PEC il **23 settembre 2026**, **oltre il termine ordinario del 18 settembre 2026**, con **istanza di acquisizione e valutazione** ai sensi dell'art. 14 D.Lgs. 152/2006 (procedimento ancora in fase di consultazione, parere motivato non ancora reso).
+
+Per scelta del Comitato, questo primo invio è stato indirizzato **al destinatario formale e ai tre enti tecnici dell'aviazione**:
+
+| Ruolo | Ente | PEC | Data |
+|---|---|---|---|
+| Destinatario formale | MASE — Commissione Tecnica VIA-VAS (proc. 8657) | va@pec.mase.gov.it (Cc referente va-5@mase.gov.it) | 23/09/2026 |
+| Per conoscenza | ENAC | protocollo@pec.enac.gov.it | 23/09/2026 |
+| Per conoscenza | ENAV | protocollogenerale@pec.enav.it | 23/09/2026 |
+| Per conoscenza | MIT | dg.ta@pec.mit.gov.it | 23/09/2026 |
+
+Gli altri enti elencati sotto (territoriali, politici, economico-sociali, ART, ADR) **non** sono stati inclusi in questo invio e restano come rubrica di riferimento per eventuali trasmissioni successive.
+
+---
+
 ## 1. DESTINATARIO FORMALE (la vera risposta alla consultazione)
 
 ### >>> MASE - Ministero dell'Ambiente e della Sicurezza Energetica <<<
