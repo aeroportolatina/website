@@ -142,10 +142,15 @@ def page(title: str, body: str, slug: str = "") -> str:
 <meta property="og:title" content="{e(title)} — Comitato per l'Aeroporto di Latina">
 <meta property="og:description" content="Archivio documentale aperto sul terzo scalo del Lazio (Aeroporto di Latina).">
 <meta property="og:url" content="{BASE_URL}/{slug}">
-<meta property="og:image" content="https://aeroportolatina.it/brand/social/facebook-group-cover-1640x856.png">
+<meta property="og:image" content="https://aeroportolatina.it/brand/social/og-it-1200x630.png">
+<meta property="og:image:secure_url" content="https://aeroportolatina.it/brand/social/og-it-1200x630.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pista con aereo dorato in decollo al tramonto — Comitato per l'Aeroporto di Latina, per il terzo scalo del Lazio">
 <meta property="og:site_name" content="Comitato per l'Aeroporto di Latina">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://aeroportolatina.it/brand/social/facebook-group-cover-1640x856.png">
+<meta name="twitter:image" content="https://aeroportolatina.it/brand/social/og-it-1200x630.png">
 <style>{CSS}</style></head>
 <body><header class="site"><div class="wrap">
 <div class="kicker"><a href="index.html">Comitato per l'Aeroporto di Latina</a></div>
